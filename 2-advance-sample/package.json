@@ -1,0 +1,22 @@
+{
+  "name": "1-beginer-sample",
+  "displayName": "Beginer Sample",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vuevn dev",
+    "build": "vuevn build",
+    "verify": "vuevn verify"
+  },
+  "vuevn": {
+    "outDir": "generate"
+  },
+  "dependencies": {
+    "vue": "^3.4.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0",
+    "@vitejs/plugin-vue": "^5.0.0"
+  }
+}
